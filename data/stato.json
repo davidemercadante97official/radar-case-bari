@@ -39060,6 +39060,76 @@
    "primo": "29/11 14:50",
    "visto": "29/11 14:50",
    "primo_ts": 1795960358
+  },
+  "702696671e57f43e": {
+   "prezzo": null,
+   "mq": null,
+   "locali": null,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Idealista",
+   "url": "https://www.idealista.it/immobile/37636323/?utm_medium=email&utm_campaign=express_newAd_sale_professional&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-11-29T190105&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&utm_notification_id=17d75315-90d6-4f20-8a74-11ceca0d10c4",
+   "img": "https://st3.idealista.it/static/common/release/home/resources/img/logo-small.png",
+   "titolo": "",
+   "id": "702696671e57f43e",
+   "zona": null,
+   "gruppo": null,
+   "scarta": "zona non riconosciuta o non nella lista",
+   "impronta": "5ce4d2901896",
+   "primo": "29/11 19:11",
+   "visto": "29/11 19:11",
+   "primo_ts": 1795975946
+  },
+  "d530530a64597e7c": {
+   "prezzo": 127500.0,
+   "mq": 144,
+   "locali": 5,
+   "camere": null,
+   "bagni": 2,
+   "piano": null,
+   "box": true,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": true,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Casa.it",
+   "url": "https://www.casa.it/immobili/55328760/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+   "img": "https://www.casa.it/external-resources/mailer/logo_black2024_darkmode.png",
+   "titolo": "Appartamento in vendita in Via Venezia,, Modugno (BA)",
+   "id": "d530530a64597e7c",
+   "zona": "Modugno",
+   "gruppo": "Comuni vicini",
+   "scarta": "comune vicino: solo ville/villette o nuova costruzione",
+   "impronta": "c78a07ec4fcf",
+   "primo": "29/11 19:11",
+   "visto": "29/11 19:11",
+   "primo_ts": 1795975946
   }
  },
  "email_lette": [
@@ -39778,10 +39848,13 @@
   "<20261129104425.B3ACA7C0048@mx4s.idealista.com>",
   "<20261129115714.421FA18000B@mxs8.idealista.com>",
   "<943c1a18-1338-203e-14bd-df792b68d423@casa.it>",
-  "<BC.4C.19803.13D4C0B6@i-07cad0af1e5f569c8.mta3vrest.sd.prd.sparkpost>"
+  "<BC.4C.19803.13D4C0B6@i-07cad0af1e5f569c8.mta3vrest.sd.prd.sparkpost>",
+  "<20261129180105.D563B44008E@mx1s.idealista.com>",
+  "<e02a518c-1618-7990-6e04-c4f5e449a945@casa.it>",
+  "<AA.CD.06626.0E86C0B6@i-0780a6785c3b2dc35.mta3vrest.sd.prd.sparkpost>"
  ],
  "tg_offset": 928800442,
- "ultimo_giro": "29/11 18:15",
+ "ultimo_giro": "29/11 19:11",
  "siti": {
   "Tecnocasa": {
    "annunci": 45,
@@ -39861,11 +39934,11 @@
  },
  "ultimo_giro_siti_ts": 1795972720.24227,
  "ultimo_giro_siti": "29/11 18:15",
- "ultimo_giro_ts": 1795972720,
+ "ultimo_giro_ts": 1795975946,
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "0 email nuove in questo giro"
+   "nota": "3 email nuove in questo giro"
   }
  }
 }
