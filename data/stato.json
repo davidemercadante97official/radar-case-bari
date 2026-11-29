@@ -39360,10 +39360,14 @@
   "<20261129001908.3DC8444034E@mx1s.idealista.com>",
   "<20261129005214.400A11380069@mxs3.idealista.com>",
   "<20261129010336.976C21380108@mxs3.idealista.com>",
-  "<20261129010438.2761F1D803D1@mx3s.idealista.com>"
+  "<20261129010438.2761F1D803D1@mx3s.idealista.com>",
+  "<EC.D4.48424.9D2BB0B6@i-0c4d8db310bfdc9a6.mta3vrest.sd.prd.sparkpost>",
+  "<7F.9A.47239.B64BB0B6@i-05129c6d1acd520d0.mta3vrest.sd.prd.sparkpost>",
+  "<5D.6F.47239.D84BB0B6@i-05129c6d1acd520d0.mta3vrest.sd.prd.sparkpost>",
+  "<53.88.23305.805BB0B6@i-03646ee7d575406c2.mta3vrest.sd.prd.sparkpost>"
  ],
  "tg_offset": 928800442,
- "ultimo_giro": "29/11 05:57",
+ "ultimo_giro": "29/11 06:53",
  "siti": {
   "Tecnocasa": {
    "annunci": 45,
@@ -39443,11 +39447,11 @@
  },
  "ultimo_giro_siti_ts": 1795928372.4327364,
  "ultimo_giro_siti": "29/11 05:57",
- "ultimo_giro_ts": 1795928373,
+ "ultimo_giro_ts": 1795931652,
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "0 email nuove in questo giro"
+   "nota": "4 email nuove in questo giro"
   }
  }
 }
