@@ -39777,10 +39777,11 @@
   "<d2a505e7-cd23-a09f-fbf0-6dba1722be55@casa.it>",
   "<20261129104425.B3ACA7C0048@mx4s.idealista.com>",
   "<20261129115714.421FA18000B@mxs8.idealista.com>",
-  "<943c1a18-1338-203e-14bd-df792b68d423@casa.it>"
+  "<943c1a18-1338-203e-14bd-df792b68d423@casa.it>",
+  "<BC.4C.19803.13D4C0B6@i-07cad0af1e5f569c8.mta3vrest.sd.prd.sparkpost>"
  ],
  "tg_offset": 928800442,
- "ultimo_giro": "29/11 16:26",
+ "ultimo_giro": "29/11 17:17",
  "siti": {
   "Tecnocasa": {
    "annunci": 45,
@@ -39860,11 +39861,11 @@
  },
  "ultimo_giro_siti_ts": 1795966093.9242404,
  "ultimo_giro_siti": "29/11 16:26",
- "ultimo_giro_ts": 1795966094,
+ "ultimo_giro_ts": 1795969117,
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "0 email nuove in questo giro"
+   "nota": "1 email nuove in questo giro"
   }
  }
 }
