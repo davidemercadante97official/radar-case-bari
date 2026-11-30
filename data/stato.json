@@ -42416,7 +42416,7 @@
   "<446fb648-0b4b-df0b-cc0f-e1e32db69f1e@casa.it>"
  ],
  "tg_offset": 928800442,
- "ultimo_giro": "30/11 21:02",
+ "ultimo_giro": "30/11 21:57",
  "siti": {
   "Tecnocasa": {
    "annunci": 45,
@@ -42496,11 +42496,11 @@
  },
  "ultimo_giro_siti_ts": 1796069109.866859,
  "ultimo_giro_siti": "30/11 21:02",
- "ultimo_giro_ts": 1796069110,
+ "ultimo_giro_ts": 1796072299,
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "4 email nuove in questo giro"
+   "nota": "0 email nuove in questo giro"
   }
  }
 }

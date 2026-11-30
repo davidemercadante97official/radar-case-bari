@@ -21456,7 +21456,7 @@
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "4 email nuove in questo giro"
+   "nota": "0 email nuove in questo giro"
   }
  },
  "siti": {
@@ -21538,6 +21538,6 @@
  },
  "ultimo_giro_siti": "30/11 21:02",
  "tg_offset": 201255722,
- "ultimo_giro": "30/11 21:02",
- "ultimo_giro_ts": 1796069110
+ "ultimo_giro": "30/11 21:57",
+ "ultimo_giro_ts": 1796072299
 }
