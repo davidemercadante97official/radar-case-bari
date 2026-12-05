@@ -54366,7 +54366,7 @@
   "<3cbc4804-64fd-8ffa-9302-ced1799bff5e@casa.it>"
  ],
  "tg_offset": 928800442,
- "ultimo_giro": "05/12 14:51",
+ "ultimo_giro": "05/12 15:41",
  "siti": {
   "Tecnocasa": {
    "annunci": 45,
@@ -54446,11 +54446,11 @@
  },
  "ultimo_giro_siti_ts": 1796478843.1396632,
  "ultimo_giro_siti": "05/12 14:51",
- "ultimo_giro_ts": 1796478843,
+ "ultimo_giro_ts": 1796481733,
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "2 email nuove in questo giro"
+   "nota": "0 email nuove in questo giro"
   }
  }
 }
