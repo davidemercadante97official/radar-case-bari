@@ -38,7 +38,7 @@
    "note": [],
    "impronta": "5a879026d888",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 10,
    "primo_ts": 1795632133
   },
@@ -80,7 +80,7 @@
    "note": [],
    "impronta": "3c974bc0500a",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 17,
    "primo_ts": 1795632133
   },
@@ -153,7 +153,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "8e1ba4d2801b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "159f3a5ba227d464": {
@@ -189,7 +189,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "02cbc51da200",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "825334c602266865": {
@@ -230,8 +230,11 @@
    "note": [],
    "impronta": "cae14be25ac5",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
-   "primo_ts": 1795632133
+   "visto": "05/12 11:38",
+   "primo_ts": 1795632133,
+   "altri_link": [
+    "https://www.casa.it/immobili/55240841/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+   ]
   },
   "58101a75cc02167d": {
    "prezzo": 180000.0,
@@ -273,7 +276,7 @@
    ],
    "impronta": "6e3f85061202",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "9ed89996ed9bb75a": {
@@ -309,7 +312,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "f9561b47ac8e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "d84242a8446a5bd1": {
@@ -392,7 +395,7 @@
    "note": [],
    "impronta": "fc323d10db9c",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "14f82b4af3a891fc": {
@@ -433,7 +436,7 @@
    "note": [],
    "impronta": "538989690102",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 25,
    "primo_ts": 1795632133
   },
@@ -560,7 +563,7 @@
    "note": [],
    "impronta": "b0bfb7001b22",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 30,
    "primo_ts": 1795632133
   },
@@ -721,7 +724,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "5b887487c9a4",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "0199f2146560f6d0": {
@@ -916,7 +919,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "b9ef4c0068b2",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6973923749a43a49": {
@@ -1522,7 +1525,7 @@
    "note": [],
    "impronta": "049ed113aeb6",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "12075983387e0ec7": {
@@ -1789,7 +1792,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "0c1100971baf",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "67e76613c2e64919": {
@@ -1825,7 +1828,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "42d84f55cf89",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "83665465b183ad48": {
@@ -1861,7 +1864,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "d287ec6695bc",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "0c17879737e94530": {
@@ -1897,7 +1900,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "2f91cc2a7980",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "924b659e93112fe0": {
@@ -1933,7 +1936,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "80775408d426",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "85e06bb652587b7d": {
@@ -1969,7 +1972,7 @@
    "scarta": "comune vicino: solo ville/villette o nuova costruzione",
    "impronta": "42b5cb0ed136",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "c456048c55daf33e": {
@@ -2005,7 +2008,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "fec8f53d714f",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6628dc45ff7c0bbb": {
@@ -2041,7 +2044,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "e1396c736c7f",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "43b82155d7abb515": {
@@ -2077,7 +2080,7 @@
    "scarta": "comune vicino: solo ville/villette o nuova costruzione",
    "impronta": "ac0f7aa72c8f",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "d100d889118da00e": {
@@ -2113,7 +2116,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "f1625db43647",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "42e23a67640d975f": {
@@ -2149,7 +2152,7 @@
    "scarta": "comune vicino: solo ville/villette o nuova costruzione",
    "impronta": "6f8e75669787",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "dfc9d7b9d7fc885b": {
@@ -2221,7 +2224,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "0c5aa0988034",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "b93c100cfb0c0396": {
@@ -2257,7 +2260,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "10e2fa38e2c5",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "3e1c0b6d10ac642e": {
@@ -2293,7 +2296,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "131fc7a6028c",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "c8919b710f8f012f": {
@@ -2329,7 +2332,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "68c99b7fa68e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "925cab382b311f6d": {
@@ -2365,7 +2368,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "e62a734e0ed1",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6e54fb313b99e672": {
@@ -2401,7 +2404,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "698c563dc19a",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "1782634c30c2ead9": {
@@ -2437,7 +2440,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "b1c74625b436",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "8a83e979105d8e9d": {
@@ -2473,7 +2476,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "10c8916b916e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6c9ac0657175cc7d": {
@@ -2509,7 +2512,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "05f9a28cd87e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "7f6a569af89d653e": {
@@ -2545,7 +2548,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "8256c3f38d2f",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "b9fd4566cf3b8c55": {
@@ -2581,7 +2584,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "c76fb138d544",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "e63c37d7c2d02050": {
@@ -2617,7 +2620,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "99fa6b16a09c",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "c9b541f02e52e40c": {
@@ -3096,7 +3099,7 @@
    "scarta": "comune vicino: solo ville/villette o nuova costruzione",
    "impronta": "cffc3b0afd6d",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "7fe41195711d1fc4": {
@@ -3132,7 +3135,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "e8fed22b79b1",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "c091b95055e401a0": {
@@ -3168,7 +3171,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "806226cb667b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "d23e5ff80955471b": {
@@ -3204,7 +3207,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "a127728e4762",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6456c35bd9c7059a": {
@@ -3240,7 +3243,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "282aa9ad954b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "628db35a2ae797df": {
@@ -3276,7 +3279,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "94857d984024",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "01cec073239903a4": {
@@ -3312,7 +3315,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "5cedddc7b375",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "31e658b2a7c10041": {
@@ -3348,7 +3351,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "18bd09023b52",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "b2facd3570dfc001": {
@@ -3384,7 +3387,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "c335f3f3dc7b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "1812ade14e6095fb": {
@@ -3427,7 +3430,7 @@
    ],
    "impronta": "75de193aa55e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "c2da4a06a42b676d": {
@@ -3463,7 +3466,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "56fe638851f5",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "708890c61362c6cf": {
@@ -3499,7 +3502,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "415db84d7585",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "a698570dd368064c": {
@@ -3535,7 +3538,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "d547943fb544",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6b393ff6148372cc": {
@@ -3571,7 +3574,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "a6ae8d8cada7",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "e0726c7a91b32926": {
@@ -3614,7 +3617,7 @@
    ],
    "impronta": "a245c6a2c255",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "2927817117025772": {
@@ -3650,7 +3653,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "2d7550b7f104",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "530cc01cd40f0d94": {
@@ -3686,7 +3689,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "f7f8596aecfe",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "b9715b01259cdb8f": {
@@ -3722,7 +3725,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "21e625c5ff68",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "dc6fa3a7829b7b45": {
@@ -3758,7 +3761,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "502a1ea1e124",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "f3721d8e5c10dce7": {
@@ -3801,7 +3804,7 @@
    ],
    "impronta": "b31a494bb8cc",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 22,
    "primo_ts": 1795632133
   },
@@ -3838,7 +3841,7 @@
    "scarta": "prezzo mancante",
    "impronta": "a204d6ffa35e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "7103dd09fe7d10f7": {
@@ -3879,7 +3882,7 @@
    "note": [],
    "impronta": "8b3924e545ec",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "687f0bea0d886d62": {
@@ -3915,7 +3918,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "94547234002d",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "3cc85363059f11fd": {
@@ -3958,7 +3961,7 @@
    ],
    "impronta": "7d8594bf0b43",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6b705e982e582d2c": {
@@ -4001,7 +4004,7 @@
    ],
    "impronta": "2ce2f8839c5e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "e7aa0722ddb2bf78": {
@@ -4044,7 +4047,7 @@
    ],
    "impronta": "3e629cffc7bf",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "123c3acfdd4e7043": {
@@ -4087,7 +4090,7 @@
    ],
    "impronta": "3b8478da4034",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "d134fab172aa7e90": {
@@ -4159,7 +4162,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "7df2d13d3585",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "1e7f026e598723a2": {
@@ -4195,7 +4198,7 @@
    "scarta": "stanza o casa per studenti",
    "impronta": "2407051c02dc",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6f40e526a4a0d45a": {
@@ -4231,7 +4234,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "8528c4e401d6",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "20d426239c375ced": {
@@ -4267,7 +4270,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "8def12e3d4d3",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6876131d5288dd27": {
@@ -4745,7 +4748,7 @@
    "note": [],
    "impronta": "41b283a86301",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "7993de12f2d15967": {
@@ -4827,7 +4830,7 @@
    "note": [],
    "impronta": "5e8fc9baeb6a",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 18,
    "primo_ts": 1795632133
   },
@@ -4864,7 +4867,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "c4745f013f54",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "1f57b6c0a4e14f02": {
@@ -4905,7 +4908,7 @@
    "note": [],
    "impronta": "18252307371a",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "161bf007fcec770e": {
@@ -4946,7 +4949,7 @@
    "note": [],
    "impronta": "7411c0ccacd2",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "271be47e16e54c9b": {
@@ -4987,7 +4990,7 @@
    "note": [],
    "impronta": "061aabd8bd31",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "9548e461a013f7aa": {
@@ -5028,7 +5031,7 @@
    "note": [],
    "impronta": "db856f38a76f",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "4f73e831cc3085fc": {
@@ -5064,7 +5067,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "b6214d9e4cc9",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "f0d7e3e79e175b40": {
@@ -5105,7 +5108,7 @@
    "note": [],
    "impronta": "0c23aef211ac",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 33,
    "primo_ts": 1795632133
   },
@@ -5142,7 +5145,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "fd88b625be69",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "0d88c6988845b55e": {
@@ -5220,7 +5223,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "0ea274bf3921",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5348b30b38508512": {
@@ -5256,7 +5259,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "956fc8e0c210",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "dc7dee298c4b2854": {
@@ -5292,7 +5295,7 @@
    "scarta": "stanza o casa per studenti",
    "impronta": "351deeb509b9",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "9d579f86552927d5": {
@@ -5328,7 +5331,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "8f92f0239318",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "9a854ab482500c25": {
@@ -5364,7 +5367,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "1b1d91f057b7",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "1ed0f15b21bc218f": {
@@ -5400,7 +5403,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "85bdfc350c74",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "cf0881359d0ab5d5": {
@@ -5436,7 +5439,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "4162aeae5abc",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "4190f2d1285d8208": {
@@ -5472,7 +5475,7 @@
    "scarta": "prezzo mancante",
    "impronta": "eefe367f5423",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "478fefaca34399b5": {
@@ -5508,7 +5511,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "eefe367f5423",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "3ad1579b03c45814": {
@@ -5544,7 +5547,7 @@
    "scarta": "prezzo mancante",
    "impronta": "eefe367f5423",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "ac9d09dfc7d332ff": {
@@ -5580,7 +5583,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "6b4805ff90b2",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "117cde3ddf02537b": {
@@ -5616,7 +5619,7 @@
    "scarta": "stanza o casa per studenti",
    "impronta": "bf6e2d74b206",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5beeff9f92f97006": {
@@ -5652,7 +5655,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "8e90c19fe128",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "8ef5099845c69f20": {
@@ -5688,7 +5691,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "9d034d209041",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5ef0230181b4b187": {
@@ -5724,7 +5727,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "317cc305bf7b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6fa85165bd66baed": {
@@ -5760,7 +5763,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "a5ae07614194",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "a2bcf48c1e45085b": {
@@ -5796,7 +5799,7 @@
    "scarta": "prezzo mancante",
    "impronta": "c337e5b5f20f",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "f29ee7bc99f17b19": {
@@ -5832,7 +5835,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "20f680063545",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "534e57bbca91ef3c": {
@@ -5868,7 +5871,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "d2a41c0e8b53",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "d56371e2808859e4": {
@@ -5904,7 +5907,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "ad7ffa4d4fe3",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "25140f7664d49e79": {
@@ -5976,7 +5979,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "5655e30c679c",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6d25f11a1dbd308d": {
@@ -6012,7 +6015,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "260caaf09344",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "altri_link": [
     "https://www.gabetti.it/vendita/bari/negozio/3335975"
    ],
@@ -6051,7 +6054,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "0dce6b92d6d9",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "e5fe32cba092aae8": {
@@ -6087,7 +6090,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "395932db96f2",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "7d76b32bb44ab94e": {
@@ -6128,7 +6131,7 @@
    "note": [],
    "impronta": "c6ded77b10a4",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "404c0fd8e9ed40f6": {
@@ -6200,7 +6203,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "9e36ded0923e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "ee3421f6c71f4253": {
@@ -6241,7 +6244,7 @@
    "note": [],
    "impronta": "5e13d2c0823b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "0632da9a3c19e5f2": {
@@ -6313,7 +6316,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "f83f83b99525",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "af95e573b525d160": {
@@ -6349,7 +6352,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "b91d1d47d6c3",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5cc7c79fcf8369f7": {
@@ -6385,7 +6388,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "03106e429c38",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "19121ea178ca5eea": {
@@ -6421,7 +6424,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "06a1bc4b56cd",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "49f59a69054c47e0": {
@@ -6457,7 +6460,7 @@
    "scarta": "Umbertino: interessa solo con box o posto auto",
    "impronta": "9c4acb76a0af",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "altri_link": [
     "https://www.gabetti.it/affitto/bari/negozio/3306780"
    ],
@@ -6496,7 +6499,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "3cba43c0a914",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "ece563b43a3bad8b": {
@@ -6532,7 +6535,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "e5a39ced9758",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "387271e56654e8b2": {
@@ -6645,7 +6648,7 @@
    "note": [],
    "impronta": "5fc8a02f5fba",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 11,
    "primo_ts": 1795632133
   },
@@ -6687,7 +6690,7 @@
    "note": [],
    "impronta": "558bcd723662",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 14,
    "primo_ts": 1795632133
   },
@@ -6729,7 +6732,7 @@
    "note": [],
    "impronta": "b60d41d9ffe2",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 32,
    "primo_ts": 1795632133
   },
@@ -6771,7 +6774,7 @@
    "note": [],
    "impronta": "0aa895f70200",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "4ea057d57f500b9b": {
@@ -6812,7 +6815,7 @@
    "note": [],
    "impronta": "994e7327f052",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 13,
    "primo_ts": 1795632133
   },
@@ -6895,7 +6898,7 @@
    "note": [],
    "impronta": "026899948b98",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "94c63426ec85e90b": {
@@ -6936,7 +6939,7 @@
    "note": [],
    "impronta": "8937cecf16b2",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 20,
    "primo_ts": 1795632133
   },
@@ -6978,7 +6981,7 @@
    "note": [],
    "impronta": "f833293b783a",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 12,
    "primo_ts": 1795632133
   },
@@ -7015,7 +7018,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "fb7f6dbc4c5f",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "84d9459e4d4e4600": {
@@ -7051,7 +7054,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "4026d1bb6f3c",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "03739feae3bf970d": {
@@ -7094,7 +7097,7 @@
    ],
    "impronta": "aadeb4b00d09",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "40708800f91fcd71": {
@@ -7130,7 +7133,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "9ccd9524fa6a",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "20c3f1b9cba48969": {
@@ -7173,7 +7176,7 @@
    ],
    "impronta": "673b48175574",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 24,
    "primo_ts": 1795632133
   },
@@ -7210,7 +7213,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "d22bb36fd7d4",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "3bf2680b83b6606e": {
@@ -7246,7 +7249,7 @@
    "scarta": "prezzo mancante",
    "impronta": "088bd565a0d0",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "42d46c3a1f3e87b0": {
@@ -7282,7 +7285,7 @@
    "scarta": "prezzo mancante",
    "impronta": "e98eaca6fc7d",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "06c0c19ec30e1b24": {
@@ -7318,7 +7321,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "7f58a8c9664c",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5bf5736090ccbc9e": {
@@ -7354,7 +7357,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "dbd7e4405f93",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "e62e4e38ee54489c": {
@@ -7390,7 +7393,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "0bb127e7c725",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "da884c8532ad8b0b": {
@@ -7426,7 +7429,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "14544ac86a2a",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "9a81ce8c50734f39": {
@@ -7504,7 +7507,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "26e26e38adf3",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "53d0703c4c2754cf": {
@@ -7540,7 +7543,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "0e632cbc7da9",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5be77e2e7ce617ff": {
@@ -7576,7 +7579,7 @@
    "scarta": "zona esclusa (San Paolo / CEP / San Pio)",
    "impronta": "018611a6328b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "f61865c2150bbcf7": {
@@ -7612,7 +7615,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "7e87be845ea5",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "cf70fcc6ead7a17f": {
@@ -7648,7 +7651,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "e277b72bac50",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "66bac430feecea68": {
@@ -7684,7 +7687,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "24bfd1d577df",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "cdb95a4ec5833535": {
@@ -7720,7 +7723,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "0bc3191fe89a",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "3b1005cac69fb0dd": {
@@ -7764,7 +7767,7 @@
    ],
    "impronta": "1da2af2427e5",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "c8d8ee9c94a7c056": {
@@ -7808,7 +7811,7 @@
    ],
    "impronta": "04a0ef5852b2",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "e7810b8a432d2fd4": {
@@ -7844,7 +7847,7 @@
    "scarta": "comune vicino: solo ville/villette o nuova costruzione",
    "impronta": "1a6a75fb82f4",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "b69d3890948907ef": {
@@ -7880,7 +7883,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "b10ebac0c643",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5631f7c58d639cf1": {
@@ -7916,7 +7919,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "9969f7cbae29",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "83780d125ce92fd1": {
@@ -7952,7 +7955,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "6148a223714b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "ddf2553861d471c6": {
@@ -7988,7 +7991,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "a6c9721557d3cdb0": {
@@ -8024,7 +8027,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "4728c3c19641",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "91f3c8e6eb8bce4e": {
@@ -8060,7 +8063,7 @@
    "scarta": "prezzo mancante",
    "impronta": "4f8e1d1ba4a3",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "bb86e30471eadd81": {
@@ -8096,7 +8099,7 @@
    "scarta": "non è un'abitazione intera (box, negozio, stanza, quota...)",
    "impronta": "3b68e1764079",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "89990e3cf85e75ff": {
@@ -8175,7 +8178,7 @@
    ],
    "impronta": "8d5cde27d45e",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5fecefc4b54ca2c8": {
@@ -8211,7 +8214,7 @@
    "scarta": "prezzo mancante",
    "impronta": "afb4f6f74e8d",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "a430f5222d05f124": {
@@ -8252,7 +8255,7 @@
    "note": [],
    "impronta": "0d3d44eb7ec5",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "313462b1e031ca30": {
@@ -8288,7 +8291,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "e6fc01279688",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "6cab858400f19367": {
@@ -8324,7 +8327,7 @@
    "scarta": "prezzo mancante",
    "impronta": "1346b2d011e9",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "4a07df0654077e31": {
@@ -8360,7 +8363,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "e9fd12f9bed2",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "dcec3ad450863e93": {
@@ -8396,7 +8399,7 @@
    "scarta": "prezzo mancante",
    "impronta": "16f9ee456b09",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "155fb4046a13f210": {
@@ -8432,7 +8435,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "fb64fdac938b",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "99b14faca59d296f": {
@@ -8468,7 +8471,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "5322cceb063242ce": {
@@ -8504,7 +8507,7 @@
    "scarta": "prezzo mancante",
    "impronta": "9a2b5d8f1b66",
    "primo": "25/11 19:33",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795632133
   },
   "344b0be9cc838cc1": {
@@ -9873,7 +9876,8 @@
    "visto": "26/11 11:52",
    "primo_ts": 1795690568,
    "altri_link": [
-    "https://www.idealista.it/immobile/37607795/?utm_medium=email&utm_campaign=daily_multiple_full&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-11-27T114808&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyFull&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=58dd8d85-d181-458f-8f6c-508f1193dd14"
+    "https://www.idealista.it/immobile/37607795/?utm_medium=email&utm_campaign=daily_multiple_full&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-11-27T114808&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyFull&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=58dd8d85-d181-458f-8f6c-508f1193dd14",
+    "https://www.idealista.it/immobile/37702327/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
    ]
   },
   "108939273cded520": {
@@ -10209,7 +10213,8 @@
    "visto": "26/11 11:52",
    "primo_ts": 1795690568,
    "altri_link": [
-    "https://www.casa.it/immobili/55380470/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+    "https://www.casa.it/immobili/55380470/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.casa.it/immobili/55380470/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
    ]
   },
   "33125c780c21d4af": {
@@ -10663,7 +10668,8 @@
     "https://www.casa.it/immobili/55328343/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
     "https://www.casa.it/immobili/55368798/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
     "https://www.casa.it/immobili/55376078/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
-    "https://www.idealista.it/immobile/37688700/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-04T114156&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=6f443c79-c88d-4a57-b9e8-c0a312b0c01d"
+    "https://www.idealista.it/immobile/37688700/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-04T114156&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=6f443c79-c88d-4a57-b9e8-c0a312b0c01d",
+    "https://www.casa.it/immobili/55376078/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
    ]
   },
   "d546bff983249bd9": {
@@ -10701,7 +10707,9 @@
    "visto": "26/11 11:52",
    "primo_ts": 1795690568,
    "altri_link": [
-    "https://www.casa.it/immobili/55380471/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+    "https://www.casa.it/immobili/55380471/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.casa.it/immobili/55380471/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.idealista.it/immobile/37703445/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
    ]
   },
   "844371a70d9eaa8d": {
@@ -10737,7 +10745,10 @@
    "impronta": "f1761c045382",
    "primo": "26/11 11:52",
    "visto": "26/11 11:52",
-   "primo_ts": 1795690568
+   "primo_ts": 1795690568,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37703444/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "1111fd3fb554f229": {
    "prezzo": 114151.0,
@@ -10774,7 +10785,9 @@
    "visto": "26/11 11:52",
    "primo_ts": 1795690568,
    "altri_link": [
-    "https://www.casa.it/immobili/55380472/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+    "https://www.casa.it/immobili/55380472/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.casa.it/immobili/55380472/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.idealista.it/immobile/37703446/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
    ]
   },
   "51beed5b965bb6f9": {
@@ -11120,7 +11133,7 @@
    "note": [],
    "impronta": "d3e057371b4b",
    "primo": "26/11 11:52",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 41,
    "primo_ts": 1795690568
   },
@@ -11164,7 +11177,7 @@
    ],
    "impronta": "ac96153bd3dc",
    "primo": "26/11 11:52",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795690568
   },
   "896d81ca8aa50810": {
@@ -11207,7 +11220,7 @@
    ],
    "impronta": "0c8d7803dc65",
    "primo": "26/11 11:52",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 45,
    "primo_ts": 1795690568
   },
@@ -11363,7 +11376,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "4c3e2917c581",
    "primo": "26/11 11:52",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795690568
   },
   "60fa98b8620d1755": {
@@ -11399,7 +11412,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "26/11 11:52",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795690568
   },
   "51a0ef44203882c1": {
@@ -12076,7 +12089,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "1bc2ee66b4c1",
    "primo": "26/11 16:29",
-   "visto": "26/11 16:29",
+   "visto": "05/12 11:38",
    "primo_ts": 1795707196
   },
   "75e40f0d3a5cc82f": {
@@ -12218,7 +12231,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "6f0a5660b8e1",
    "primo": "26/11 17:37",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795711204
   },
   "4ae5edc9560a6d74": {
@@ -12986,7 +12999,8 @@
    "primo_ts": 1795722620,
    "altri_link": [
     "https://www.idealista.it/immobile/37616149/?utm_medium=email&utm_campaign=daily_multiple_full&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-11-27T114808&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyFull&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=58dd8d85-d181-458f-8f6c-508f1193dd14",
-    "https://www.casa.it/immobili/55381151/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+    "https://www.casa.it/immobili/55381151/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.idealista.it/immobile/37704050/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
    ]
   },
   "3c28b83f1adf922a": {
@@ -13931,7 +13945,8 @@
    "primo_ts": 1795771412,
    "altri_link": [
     "https://www.casa.it/immobili/55372940/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
-    "https://www.casa.it/immobili/55375618/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+    "https://www.casa.it/immobili/55375618/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.idealista.it/immobile/37697897/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
    ]
   },
   "4fb6966f6243bb53": {
@@ -14889,7 +14904,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "27/11 11:28",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1795775481
   },
   "bd93e0b46a3ff75d": {
@@ -17210,7 +17225,7 @@
    "note": [],
    "impronta": "df9a9c57f4fa",
    "primo": "28/11 10:58",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 64,
    "primo_ts": 1795860158
   },
@@ -18255,7 +18270,8 @@
    "visto": "30/11 10:51",
    "primo_ts": 1795946167,
    "altri_link": [
-    "https://www.casa.it/immobili/55376781/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+    "https://www.casa.it/immobili/55376781/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.casa.it/immobili/55376781/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
    ]
   },
   "bbf38b15c0862a47": {
@@ -20001,7 +20017,10 @@
    "impronta": "620c86422450",
    "primo": "30/11 13:14",
    "visto": "30/11 13:14",
-   "primo_ts": 1796041056
+   "primo_ts": 1796041056,
+   "altri_link": [
+    "https://www.casa.it/immobili/55389668/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+   ]
   },
   "ad575e22242b6efb": {
    "prezzo": null,
@@ -20111,7 +20130,7 @@
    "note": [],
    "impronta": "7dd0b8acd945",
    "primo": "30/11 13:14",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796041056
   },
   "1f2fd839219c3eb3": {
@@ -20217,7 +20236,7 @@
    "scarta": "Umbertino: interessa solo con box o posto auto",
    "impronta": "8c643ad5c564",
    "primo": "30/11 14:41",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796046339
   },
   "23e2dcdc43da2a30": {
@@ -20408,7 +20427,7 @@
    ],
    "impronta": "85ae269afbb7",
    "primo": "30/11 15:51",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 70,
    "primo_ts": 1796050400
   },
@@ -20445,7 +20464,7 @@
    "scarta": "prezzo mancante",
    "impronta": "4cdcf6c26dc3",
    "primo": "30/11 15:51",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796050400
   },
   "148c4d0391180b6d": {
@@ -21368,7 +21387,7 @@
    "note": [],
    "impronta": "bcc6662508dd",
    "primo": "30/11 19:58",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 72,
    "primo_ts": 1796065302,
    "altri_link": [
@@ -21455,7 +21474,7 @@
    "note": [],
    "impronta": "29f434e8535d",
    "primo": "30/11 19:58",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796065302
   },
   "95b4c33254732f55": {
@@ -22429,7 +22448,7 @@
    "note": [],
    "impronta": "40c273a8aaf2",
    "primo": "01/12 11:46",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796122328
   },
   "98d096e8a42c18d0": {
@@ -22470,7 +22489,7 @@
    "note": [],
    "impronta": "1e4aa431af2d",
    "primo": "01/12 11:46",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 77,
    "primo_ts": 1796122328
   },
@@ -23237,7 +23256,7 @@
    "note": [],
    "impronta": "33958c6f2b6d",
    "primo": "01/12 14:03",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796130718
   },
   "263c6450e198a789": {
@@ -23694,7 +23713,7 @@
    "scarta": "comune vicino: solo ville/villette o nuova costruzione",
    "impronta": "d8ad07dd19c7",
    "primo": "01/12 18:14",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796145567
   },
   "afc37f9466a21aff": {
@@ -23730,7 +23749,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "e8d6ccc90822",
    "primo": "01/12 18:14",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796145567
   },
   "904f5fe8f3426277": {
@@ -24079,7 +24098,7 @@
    "note": [],
    "impronta": "bcbc38ec4cb5",
    "primo": "01/12 22:07",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796159502
   },
   "524fd1cbccb153e2": {
@@ -24115,7 +24134,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "77c831c0ae69",
    "primo": "01/12 22:07",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796159502
   },
   "20b746ba5c322093": {
@@ -24156,7 +24175,7 @@
    "note": [],
    "impronta": "284be84c9db7",
    "primo": "01/12 22:07",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796159502
   },
   "ed4d1ca04b3ad5fa": {
@@ -24892,7 +24911,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "5779edcef9c2",
    "primo": "02/12 10:46",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796205262
   },
   "fbed9183b4fa1d65": {
@@ -24928,7 +24947,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "f471cfefca78",
    "primo": "02/12 10:46",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796205262
   },
   "a26dec2e368b49ef": {
@@ -25539,7 +25558,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "f871a4d6dc18",
    "primo": "02/12 13:02",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796213195
   },
   "5a2cf1fe4d4ba6bd": {
@@ -25575,7 +25594,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "e274d22e3cb9",
    "primo": "02/12 13:02",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796213195
   },
   "c7de30e3a4ddcf8e": {
@@ -25716,7 +25735,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "a154b3ba2ca5",
    "primo": "02/12 15:21",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796221669
   },
   "fe80570fc1daca1f": {
@@ -26032,7 +26051,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "d650bf3e1923",
    "primo": "02/12 17:37",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796229617
   },
   "96d2ff98a5f2b5eb": {
@@ -26068,7 +26087,7 @@
    "scarta": "affitti esclusi per questo gruppo",
    "impronta": "b6b30d9fe68b",
    "primo": "02/12 19:35",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796236734
   },
   "ef6411e4d9313cb4": {
@@ -27973,7 +27992,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "03/12 11:50",
-   "visto": "04/12 09:38",
+   "visto": "05/12 11:38",
    "primo_ts": 1796295367
   },
   "2da92566ab85e8be": {
@@ -28155,7 +28174,7 @@
    "scarta": "comune vicino: solo ville/villette o nuova costruzione",
    "impronta": "cf6381071700",
    "primo": "03/12 11:50",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796295367
   },
   "5d0f4f0f54671d6f": {
@@ -28191,7 +28210,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "098159a39e27",
    "primo": "03/12 11:50",
-   "visto": "03/12 16:45",
+   "visto": "05/12 11:38",
    "primo_ts": 1796295367
   },
   "ae698c1d630d550a": {
@@ -28263,7 +28282,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "bdd043921bc9",
    "primo": "03/12 11:50",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796295367
   },
   "aa07acd985bd604b": {
@@ -28410,7 +28429,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "922bba8f0d67",
    "primo": "03/12 14:12",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796303796
   },
   "035e3f025eefc03b": {
@@ -28557,7 +28576,7 @@
    "scarta": "prezzo mancante",
    "impronta": "d256b4b36a98",
    "primo": "03/12 16:45",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796313468
   },
   "bb6457e498d6142a": {
@@ -28872,7 +28891,7 @@
    "note": [],
    "impronta": "374ddf699d2c",
    "primo": "03/12 20:41",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 92,
    "primo_ts": 1796327080
   },
@@ -28914,7 +28933,7 @@
    "note": [],
    "impronta": "638a73a4f1d3",
    "primo": "03/12 20:41",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 91,
    "primo_ts": 1796327080
   },
@@ -29182,7 +29201,7 @@
    ],
    "impronta": "01d7105ba681",
    "primo": "03/12 22:37",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 94,
    "primo_ts": 1796334250
   },
@@ -29358,7 +29377,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "04/12 02:34",
-   "visto": "04/12 02:34",
+   "visto": "05/12 11:38",
    "primo_ts": 1796348255
   },
   "7d95bd96eee54b5d": {
@@ -30032,7 +30051,10 @@
    "primo": "04/12 10:50",
    "visto": "04/12 10:50",
    "msg_id": 95,
-   "primo_ts": 1796378001
+   "primo_ts": 1796378001,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37696607/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "04234a911c3e8847": {
    "prezzo": null,
@@ -30066,7 +30088,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "04/12 10:50",
-   "visto": "04/12 10:50",
+   "visto": "05/12 11:38",
    "primo_ts": 1796378001
   },
   "1c7e791fc371e73b": {
@@ -30102,7 +30124,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "ba41f44fd8f1",
    "primo": "04/12 10:50",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796378001
   },
   "f7d6e64bf4b786e1": {
@@ -30210,7 +30232,7 @@
    "scarta": "Murat (centro): interessa solo con box o posto auto",
    "impronta": "3e70208948f2",
    "primo": "04/12 10:50",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796378001
   },
   "60c4953b0ccd51b5": {
@@ -30316,7 +30338,10 @@
    "impronta": "5d96005092e7",
    "primo": "04/12 11:50",
    "visto": "04/12 11:50",
-   "primo_ts": 1796381638
+   "primo_ts": 1796381638,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37696705/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "f883ff1a5706617b": {
    "prezzo": 700.0,
@@ -30470,7 +30495,7 @@
    ],
    "impronta": "287b90d156d5",
    "primo": "04/12 11:50",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796381638
   },
   "a90913dd178c524e": {
@@ -30506,7 +30531,7 @@
    "scarta": "vendita sopra il budget",
    "impronta": "d93861b5aa0a",
    "primo": "04/12 11:50",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796381638
   },
   "41f54923c867dd79": {
@@ -30549,7 +30574,7 @@
    ],
    "impronta": "d0a2c1a91c18",
    "primo": "04/12 11:50",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796381638
   },
   "e7c02d4371053e87": {
@@ -30590,7 +30615,7 @@
    "note": [],
    "impronta": "9b567946619b",
    "primo": "04/12 11:50",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "msg_id": 96,
    "primo_ts": 1796381638
   },
@@ -30735,7 +30760,10 @@
    "impronta": "1bb9a17d88e6",
    "primo": "04/12 12:54",
    "visto": "04/12 12:54",
-   "primo_ts": 1796385535
+   "primo_ts": 1796385535,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37698046/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "dac1e9e13551b7be": {
    "prezzo": 125000.0,
@@ -30770,7 +30798,10 @@
    "impronta": "1e7354e2ef23",
    "primo": "04/12 12:54",
    "visto": "04/12 12:54",
-   "primo_ts": 1796385535
+   "primo_ts": 1796385535,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37698707/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "8eac59f6c249a723": {
    "prezzo": 75000.0,
@@ -30805,7 +30836,10 @@
    "impronta": "139f5d9b247f",
    "primo": "04/12 12:54",
    "visto": "04/12 12:54",
-   "primo_ts": 1796385535
+   "primo_ts": 1796385535,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37699195/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "031b0c068c0c43f3": {
    "prezzo": null,
@@ -30839,7 +30873,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "04/12 12:54",
-   "visto": "04/12 12:54",
+   "visto": "05/12 11:38",
    "primo_ts": 1796385535
   },
   "04c60a13a00b523d": {
@@ -30877,7 +30911,8 @@
    "visto": "04/12 12:54",
    "primo_ts": 1796385535,
    "altri_link": [
-    "https://www.casa.it/immobili/55387132/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+    "https://www.casa.it/immobili/55387132/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+    "https://www.idealista.it/immobile/37699264/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
    ]
   },
   "20f8c2957dd0d874": {
@@ -30913,7 +30948,7 @@
    "scarta": "zona esclusa (Fuori dalle zone scelte)",
    "impronta": "08fbe14b1532",
    "primo": "04/12 12:54",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796385535
   },
   "c13b021fa3da3caf": {
@@ -30985,7 +31020,10 @@
    "impronta": "cad22f288119",
    "primo": "04/12 14:06",
    "visto": "04/12 14:06",
-   "primo_ts": 1796390169
+   "primo_ts": 1796390169,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37702026/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "c227277fbc1dd2d9": {
    "prezzo": 114000.0,
@@ -31019,8 +31057,11 @@
    "scarta": "comune vicino: solo ville/villette o nuova costruzione",
    "impronta": "344a55b92832",
    "primo": "04/12 15:28",
-   "visto": "04/12 15:28",
-   "primo_ts": 1796395250
+   "visto": "05/12 11:38",
+   "primo_ts": 1796395250,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37702473/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "ea618ba2463a389b": {
    "prezzo": 93994.0,
@@ -31055,7 +31096,10 @@
    "impronta": "1067a6cc74b0",
    "primo": "04/12 15:28",
    "visto": "04/12 15:28",
-   "primo_ts": 1796395250
+   "primo_ts": 1796395250,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37702416/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "9d8d0c294f0bb331": {
    "prezzo": 230000.0,
@@ -31131,7 +31175,10 @@
    "impronta": "28fd6b4b5e7c",
    "primo": "04/12 16:37",
    "visto": "04/12 16:37",
-   "primo_ts": 1796398948
+   "primo_ts": 1796398948,
+   "altri_link": [
+    "https://www.idealista.it/immobile/37704359/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce"
+   ]
   },
   "145e43b8e61bca8f": {
    "prezzo": 319000.0,
@@ -31514,7 +31561,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "04/12 17:39",
-   "visto": "04/12 17:39",
+   "visto": "05/12 11:38",
    "primo_ts": 1796402570
   },
   "0e9024196140270f": {
@@ -31549,7 +31596,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "04/12 17:39",
-   "visto": "04/12 17:39",
+   "visto": "05/12 11:38",
    "primo_ts": 1796402570
   },
   "4f3a2129ecfb4e54": {
@@ -31584,7 +31631,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "04/12 17:39",
-   "visto": "04/12 17:39",
+   "visto": "05/12 11:38",
    "primo_ts": 1796402570
   },
   "65faf345ecb5e0e3": {
@@ -31655,7 +31702,7 @@
    "scarta": "zona non riconosciuta o non nella lista",
    "impronta": "5ce4d2901896",
    "primo": "04/12 18:39",
-   "visto": "04/12 18:39",
+   "visto": "05/12 11:38",
    "primo_ts": 1796406176
   },
   "4f9a4f3fe87b90c4": {
@@ -31735,7 +31782,7 @@
    "note": [],
    "impronta": "d66095cae8c0",
    "primo": "04/12 19:38",
-   "visto": "05/12 08:56",
+   "visto": "05/12 11:38",
    "primo_ts": 1796409774
   },
   "eb616783fc98fc75": {
@@ -32706,20 +32753,829 @@
    "primo": "05/12 08:56",
    "visto": "05/12 08:56",
    "primo_ts": 1796457545
+  },
+  "910b83457d0e1478": {
+   "prezzo": 170000.0,
+   "mq": 161,
+   "locali": 3,
+   "camere": null,
+   "bagni": 3,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Casa.it",
+   "url": "https://www.casa.it/immobili/55389124/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+   "img": "https://www.casa.it/external-resources/mailer/logo_black2024_darkmode.png",
+   "titolo": "Appartamento in vendita in Via sant'ignazio 70131,, Carbonara, Bari (BA)",
+   "id": "910b83457d0e1478",
+   "zona": "Carbonara",
+   "gruppo": "Bari",
+   "scarta": null,
+   "media_mq": 1700.0,
+   "eur_mq": 1056.0,
+   "rapporto": 0.621,
+   "livello": "super",
+   "note": [],
+   "impronta": "c25644934194",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "msg_id": 103,
+   "primo_ts": 1796467309
+  },
+  "2547e739de5893cb": {
+   "prezzo": 54563.0,
+   "mq": 100,
+   "locali": 4,
+   "camere": null,
+   "bagni": 2,
+   "piano": null,
+   "box": true,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": true,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Casa.it",
+   "url": "https://www.casa.it/immobili/55385934/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+   "img": "https://www.casa.it/external-resources/mailer/logo_black2024_darkmode.png",
+   "titolo": "Appartamento in vendita in Via Vincenzo Zaccaria,, Loseto, Bari (BA)",
+   "id": "2547e739de5893cb",
+   "zona": "Loseto",
+   "gruppo": "Bari",
+   "scarta": "aste escluse per questo gruppo",
+   "impronta": "0ef05296d265",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "0ac473c09324f47a": {
+   "prezzo": 82501.0,
+   "mq": 72,
+   "locali": 3,
+   "camere": null,
+   "bagni": 1,
+   "piano": null,
+   "box": true,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": true,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Casa.it",
+   "url": "https://www.casa.it/immobili/55385823/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+   "img": "https://images-1.casa.it/360x280-fit/listing/0/00/e7/ab/865661308.jpg",
+   "titolo": "Appartamento in vendita in Via Melo da Bari,, Murat, Bari (BA)",
+   "id": "0ac473c09324f47a",
+   "zona": "Murat (centro)",
+   "gruppo": "Bari",
+   "scarta": "aste escluse per questo gruppo",
+   "impronta": "6836e2c12161",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "ac652f73b698605e": {
+   "prezzo": 45551.0,
+   "mq": 68,
+   "locali": 3,
+   "camere": null,
+   "bagni": 1,
+   "piano": null,
+   "box": true,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": true,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Casa.it",
+   "url": "https://www.casa.it/immobili/55385803/?utm_source=alerts-casa&utm_medium=email&utm_campaign=daily_expressRecap_full_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
+   "img": "https://images-1.casa.it/360x280-fit/listing/0/ae/78/eb/865660768.jpg",
+   "titolo": "Appartamento in vendita in Via Indipendenza,, Libertà, Bari (BA)",
+   "id": "ac652f73b698605e",
+   "zona": "Libertà",
+   "gruppo": "Bari",
+   "scarta": "aste escluse per questo gruppo",
+   "impronta": "7d3ce8aaa12b",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "3a4fb8d291267c90": {
+   "prezzo": null,
+   "mq": null,
+   "locali": null,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Idealista",
+   "url": "https://www.idealista.it/immobile/37715540/?utm_medium=email&utm_campaign=express_newAd_rent_professional&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T105927&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&utm_notification_id=be3478cf-ad3a-4148-828f-058c729e0aaf",
+   "img": "https://st3.idealista.it/static/common/release/home/resources/img/logo-small.png",
+   "titolo": "",
+   "id": "3a4fb8d291267c90",
+   "zona": null,
+   "gruppo": null,
+   "scarta": "zona non riconosciuta o non nella lista",
+   "impronta": "5ce4d2901896",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "ed769e8d71954ac4": {
+   "prezzo": null,
+   "mq": null,
+   "locali": null,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Idealista",
+   "url": "https://www.idealista.it/immobile/37715916/?utm_medium=email&utm_campaign=express_newAd_rent_professional&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113033&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&utm_notification_id=75a4fe9b-bdf0-48ba-bd14-eb5ea443ded7",
+   "img": "https://st3.idealista.it/static/common/release/home/resources/img/logo-small.png",
+   "titolo": "",
+   "id": "ed769e8d71954ac4",
+   "zona": null,
+   "gruppo": null,
+   "scarta": "zona non riconosciuta o non nella lista",
+   "impronta": "5ce4d2901896",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "403ab6a9e3f419ad": {
+   "prezzo": 159000.0,
+   "mq": 115,
+   "locali": 4,
+   "camere": null,
+   "bagni": null,
+   "piano": "piano rialzato",
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": true,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Idealista",
+   "url": "https://www.idealista.it/immobile/37708845/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce",
+   "img": "https://maps.googleapis.com/maps/api/staticmap?path=weight%3A2%7Ccolor%3A0xb62682ff%7Cfillcolor%3A0xb6268240%7Cenc%3Aa%7CzyFmpvdBf%7EEqvVbnE_oDj_%40ypNzXqxUm%60Lm%7BBgoIfi_%40we%40bbD%7BvCa%5DccBdra%40xjPzK&size=100x100&format=png&maptype=roadmap&language=it&key=AIzaSyBRpOhOa6rfjFhw46jf0pv9tXotz0HxLzE&signature=K6w224KZ0ZjTfsm6IvM9_Zfp0Dk=",
+   "titolo": "Novità",
+   "id": "403ab6a9e3f419ad",
+   "zona": "Poggiofranco",
+   "gruppo": "Bari",
+   "scarta": null,
+   "media_mq": 2531.0,
+   "eur_mq": 1383.0,
+   "rapporto": 0.546,
+   "livello": "super",
+   "note": [],
+   "impronta": "0dfb38805ea3",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "msg_id": 102,
+   "primo_ts": 1796467309
+  },
+  "30c1a0f4860cb81a": {
+   "prezzo": 64125.0,
+   "mq": 105,
+   "locali": 3,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": true,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Idealista",
+   "url": "https://www.idealista.it/immobile/37706195/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce",
+   "img": "https://img4.idealista.it/blur/500_375_mq/0/id.pro.it.image.master/52/bf/b9/865471634.jpg",
+   "titolo": "Novità, Trilocale a Giovinazzo",
+   "id": "30c1a0f4860cb81a",
+   "zona": "Giovinazzo",
+   "gruppo": "Comuni vicini",
+   "scarta": "comune vicino: solo ville/villette o nuova costruzione",
+   "impronta": "6d88fd874b77",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "1a230803333fc912": {
+   "prezzo": 82500.0,
+   "mq": 112,
+   "locali": 3,
+   "camere": null,
+   "bagni": null,
+   "piano": "3°",
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": false,
+   "ristrutturare": false,
+   "asta": true,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Idealista",
+   "url": "https://www.idealista.it/immobile/37702087/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce",
+   "img": "https://img4.idealista.it/blur/500_375_mq/0/id.pro.it.image.master/7b/aa/39/865365695.jpg",
+   "titolo": "Novità",
+   "id": "1a230803333fc912",
+   "zona": "Modugno",
+   "gruppo": "Comuni vicini",
+   "scarta": "comune vicino: solo ville/villette o nuova costruzione",
+   "impronta": "37ecc03fdc40",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "18034813715d11ba": {
+   "prezzo": 50966.0,
+   "mq": 81,
+   "locali": 3,
+   "camere": null,
+   "bagni": null,
+   "piano": "piano terra",
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": false,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Idealista",
+   "url": "https://www.idealista.it/immobile/37696469/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-05T113510&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=9da8b4c0-3230-4567-94c9-dc9fffb928ce",
+   "img": "https://img4.idealista.it/blur/500_375_mq/0/id.pro.it.image.master/38/6b/bb/865242684.jpg",
+   "titolo": "Novità",
+   "id": "18034813715d11ba",
+   "zona": "Bitritto",
+   "gruppo": "Comuni vicini",
+   "scarta": "comune vicino: solo ville/villette o nuova costruzione",
+   "impronta": "fd09c2d5df55",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "018722e4b1cd77de": {
+   "prezzo": 230000.0,
+   "mq": 105,
+   "locali": 3,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": true,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Tempocasa",
+   "url": "https://tempocasa.it/it/vendita/bari/adelfia/villa-bifamiliare/3159602",
+   "scheda_letta": false,
+   "titolo": "Villa bifamiliare in Vendita a Adelfia · Canneto",
+   "img": "https://cdn.tempocasa.com/images/2026/12/04/f5b9f2af-2768-4ca5-9181-416f57f57892/high.jpg",
+   "id": "018722e4b1cd77de",
+   "zona": "Adelfia",
+   "gruppo": "Comuni vicini",
+   "scarta": null,
+   "media_mq": 1282.0,
+   "eur_mq": 2190.0,
+   "rapporto": 1.709,
+   "livello": "caro",
+   "note": [
+    "🏡 Villa / casa indipendente"
+   ],
+   "impronta": "d07982c94f9a",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "658314de7d6c6290": {
+   "prezzo": 45000.0,
+   "mq": 30,
+   "locali": 1,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=10599",
+   "scheda_letta": false,
+   "titolo": "Bari Carrassi - Appartamento 1 vano+acc. in Vendita",
+   "img": "https://www.vistocasa.com/immobili/fotoimmobile10599/77.jpeg",
+   "id": "658314de7d6c6290",
+   "zona": "Carrassi",
+   "gruppo": "Bari",
+   "scarta": "solo 30 m²",
+   "impronta": "eff723fe0cc4",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "e5e8eb52f44f6d52": {
+   "prezzo": 330000.0,
+   "mq": 90,
+   "locali": 4,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": true,
+   "terrazzo": null,
+   "ascensore": true,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=10497",
+   "scheda_letta": false,
+   "titolo": "Bisceglie II° Spiaggia - APPARTAMENTO 4 VANI VISTA MARE in Vendita",
+   "img": "https://www.vistocasa.com/immobili_small/fotoimmobile10497/6.jpg",
+   "id": "e5e8eb52f44f6d52",
+   "zona": "Fuori dalle zone scelte",
+   "gruppo": "Fuori",
+   "scarta": "zona esclusa (Fuori dalle zone scelte)",
+   "impronta": "d6b80a34200b",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "8d42a00787b33d78": {
+   "prezzo": null,
+   "mq": null,
+   "locali": null,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=10240",
+   "scheda_letta": false,
+   "titolo": "Dettagli",
+   "img": null,
+   "id": "8d42a00787b33d78",
+   "zona": null,
+   "gruppo": null,
+   "scarta": "zona non riconosciuta o non nella lista",
+   "impronta": "5ce4d2901896",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "d34d8b9c3d8f4ca6": {
+   "prezzo": 38000.0,
+   "mq": 40,
+   "locali": 1,
+   "camere": null,
+   "bagni": null,
+   "piano": "piano terra",
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": true,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=8899",
+   "scheda_letta": false,
+   "titolo": "Bisceglie Centro - 1 VANO in Vendita",
+   "img": "https://www.vistocasa.com/immobili_small/fotoimmobile8899/Venduto%20nuovo%202021%20x%20SITO%20WEB.jpg",
+   "id": "d34d8b9c3d8f4ca6",
+   "zona": "Fuori dalle zone scelte",
+   "gruppo": "Fuori",
+   "scarta": "zona esclusa (Fuori dalle zone scelte)",
+   "impronta": "f054c0d7e76b",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "6c8b7ba75cfc958f": {
+   "prezzo": 120000.0,
+   "mq": 80,
+   "locali": 3,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": true,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=4762",
+   "scheda_letta": false,
+   "titolo": "Bisceglie Seminario - Appartamento 3 vani in Vendita",
+   "img": "https://www.vistocasa.com/immobili_small/fotoimmobile4762/Venduto%20nuovo%202021%20x%20SITO%20WEB.jpg",
+   "id": "6c8b7ba75cfc958f",
+   "zona": "Fuori dalle zone scelte",
+   "gruppo": "Fuori",
+   "scarta": "zona esclusa (Fuori dalle zone scelte)",
+   "impronta": "b0d3972b1385",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "8c0e61c68442b4ff": {
+   "prezzo": 88000.0,
+   "mq": 50,
+   "locali": 1,
+   "camere": null,
+   "bagni": null,
+   "piano": "piano terra",
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=8438",
+   "scheda_letta": false,
+   "titolo": "Bitonto Ospedale - Appartamento 1 vano in Vendita",
+   "img": "https://www.vistocasa.com/immobili/fotoimmobile8438/1.jpg",
+   "id": "8c0e61c68442b4ff",
+   "zona": "Bitonto",
+   "gruppo": "Comuni vicini",
+   "scarta": "comune vicino: solo ville/villette o nuova costruzione",
+   "impronta": "0e9a03d457f5",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "188f2f491c07ecd4": {
+   "prezzo": 13000.0,
+   "mq": 20,
+   "locali": 1,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=8152",
+   "scheda_letta": false,
+   "titolo": "Agenzia Vistocasa Bisceglie",
+   "img": "https://www.vistocasa.com/immobili_small/fotoimmobile8152/Venduto%20nuovo%202021%20x%20SITO%20WEB.jpg",
+   "id": "188f2f491c07ecd4",
+   "zona": "Fuori dalle zone scelte",
+   "gruppo": "Fuori",
+   "scarta": "zona esclusa (Fuori dalle zone scelte)",
+   "impronta": "e3fcca52b25d",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "3a36d62c45ca665e": {
+   "prezzo": 155000.0,
+   "mq": 130,
+   "locali": 4,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=9263",
+   "scheda_letta": false,
+   "titolo": "Bisceglie Centro - 4 VANI+ACC in Vendita",
+   "img": "https://www.vistocasa.com/immobili_small/fotoimmobile9263/Venduto%20nuovo%202021%20x%20SITO%20WEB.jpg",
+   "id": "3a36d62c45ca665e",
+   "zona": "Fuori dalle zone scelte",
+   "gruppo": "Fuori",
+   "scarta": "zona esclusa (Fuori dalle zone scelte)",
+   "impronta": "3df9fce19a62",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "4f9f58a774c4a4cc": {
+   "prezzo": 60000.0,
+   "mq": 90,
+   "locali": 3,
+   "camere": null,
+   "bagni": null,
+   "piano": "piano terra",
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": true,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=8996",
+   "scheda_letta": false,
+   "titolo": "Barletta Centro - 3 VANI CON ESPOSIZIONE ANGOLARE in Vendita",
+   "img": "https://www.vistocasa.com/immobili_small/fotoimmobile8996/Venduto%20nuovo%202021%20x%20SITO%20WEB.jpg",
+   "id": "4f9f58a774c4a4cc",
+   "zona": "Fuori dalle zone scelte",
+   "gruppo": "Fuori",
+   "scarta": "zona esclusa (Fuori dalle zone scelte)",
+   "impronta": "c87a5d7c03f4",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "445cceb433cb639d": {
+   "prezzo": 45000.0,
+   "mq": 40,
+   "locali": 1,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": true,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": true,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Vistocasa",
+   "url": "https://www.vistocasa.com/it/immobile.aspx?ArticoliId=9997",
+   "scheda_letta": false,
+   "titolo": "di Bisceglie, proponiamo in vendita un comodo bilocale di circa",
+   "img": "https://www.vistocasa.com/immobili_small/fotoimmobile9997/IN%20TRATTATIVA%20nuovo%202021%20x%20SITO%20WEB.jpg",
+   "id": "445cceb433cb639d",
+   "zona": "Fuori dalle zone scelte",
+   "gruppo": "Fuori",
+   "scarta": "zona esclusa (Fuori dalle zone scelte)",
+   "impronta": "7aa0cbaa5225",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "primo_ts": 1796467309
+  },
+  "210e65b9c6cc03fd": {
+   "prezzo": 215000.0,
+   "mq": 128,
+   "locali": 4,
+   "camere": null,
+   "bagni": 2,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": "vendita",
+   "affitto": false,
+   "fonte": "Professionecasa",
+   "url": "https://www.professionecasa.it/appartamento/vendita/bari/3287571",
+   "scheda_letta": false,
+   "titolo": "Appartamento in vendita  a Bari · Via Colonnello Lorenzo D'Avanzo, 40 - Bari (BA)",
+   "img": "https://media.professionecasa.it/getImage.ashx?f=345/5b22a7d5-929c-44f2-87aa-08e5d54262af-y.jpg&l=2&r=c&x=760&y=570&c=ffffff",
+   "id": "210e65b9c6cc03fd",
+   "zona": "Japigia",
+   "gruppo": "Bari",
+   "scarta": null,
+   "media_mq": 2418.0,
+   "eur_mq": 1680.0,
+   "rapporto": 0.695,
+   "livello": "super",
+   "note": [],
+   "impronta": "c63fb1370222",
+   "primo": "05/12 11:38",
+   "visto": "05/12 11:38",
+   "msg_id": 104,
+   "primo_ts": 1796467309
   }
  },
  "email_lette": [],
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "2 email nuove in questo giro"
+   "nota": "7 email nuove in questo giro"
   }
  },
  "siti": {
   "Tecnocasa": {
-   "annunci": 45,
-   "errori": [],
-   "ok": true
+   "annunci": 30,
+   "errori": [
+    "https://www.tecnocasa.it/annunci/immobili/puglia/bari/bari.html/pag-2: ReadTimeout HTTPSConnectionPool(host='www.tecnocasa.it', port=443): Read timed out. (read ti"
+   ],
+   "ok": false
   },
   "RE/MAX": {
    "annunci": 24,
@@ -32792,8 +33648,8 @@
    "ok": true
   }
  },
- "ultimo_giro_siti": "05/12 08:56",
+ "ultimo_giro_siti": "05/12 11:38",
  "tg_offset": 201255722,
- "ultimo_giro": "05/12 09:44",
- "ultimo_giro_ts": 1796460360
+ "ultimo_giro": "05/12 11:38",
+ "ultimo_giro_ts": 1796467309
 }
