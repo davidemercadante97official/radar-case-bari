@@ -33645,7 +33645,10 @@
    "impronta": "18fda4e31544",
    "primo": "05/12 12:35",
    "visto": "05/12 12:35",
-   "primo_ts": 1796470739
+   "primo_ts": 1796470739,
+   "altri_link": [
+    "https://www.casa.it/immobili/55393640/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+   ]
   },
   "fe20e8ad76830dd0": {
    "prezzo": 20823.0,
@@ -35301,13 +35304,48 @@
    "primo": "06/12 12:00",
    "visto": "06/12 12:00",
    "primo_ts": 1796554965
+  },
+  "382b046a07d351ef": {
+   "prezzo": null,
+   "mq": null,
+   "locali": null,
+   "camere": null,
+   "bagni": null,
+   "piano": null,
+   "box": null,
+   "balcone": null,
+   "terrazzo": null,
+   "ascensore": null,
+   "ristrutturare": false,
+   "asta": false,
+   "occupato": false,
+   "non_visitabile": false,
+   "non_casa": false,
+   "studenti": false,
+   "transitorio": false,
+   "indipendente": false,
+   "nuova": false,
+   "contratto": null,
+   "affitto": false,
+   "fonte": "Idealista",
+   "url": "https://www.idealista.it/immobile/37711311/?utm_medium=email&utm_campaign=express_newAd_sale_professional&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-06T121843&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&utm_notification_id=4d5098e7-ce2c-4e6d-9368-0b6e6e3fe040",
+   "img": "https://st3.idealista.it/static/common/release/home/resources/img/logo-small.png",
+   "titolo": "",
+   "id": "382b046a07d351ef",
+   "zona": null,
+   "gruppo": null,
+   "scarta": "zona non riconosciuta o non nella lista",
+   "impronta": "5ce4d2901896",
+   "primo": "06/12 12:49",
+   "visto": "06/12 12:49",
+   "primo_ts": 1796557826
   }
  },
  "email_lette": [],
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "5 email nuove in questo giro"
+   "nota": "3 email nuove in questo giro"
   }
  },
  "siti": {
@@ -35389,6 +35427,6 @@
  },
  "ultimo_giro_siti": "06/12 12:00",
  "tg_offset": 201255722,
- "ultimo_giro": "06/12 12:00",
- "ultimo_giro_ts": 1796554965
+ "ultimo_giro": "06/12 12:49",
+ "ultimo_giro_ts": 1796557826
 }
