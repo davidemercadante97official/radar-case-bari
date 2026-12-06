@@ -54844,7 +54844,7 @@
   "<20261206012341.E5CC51E802AB@mxs2.idealista.com>"
  ],
  "tg_offset": 928800442,
- "ultimo_giro": "06/12 03:06",
+ "ultimo_giro": "06/12 03:59",
  "siti": {
   "Tecnocasa": {
    "annunci": 45,
@@ -54924,11 +54924,11 @@
  },
  "ultimo_giro_siti_ts": 1796522967.7829401,
  "ultimo_giro_siti": "06/12 03:06",
- "ultimo_giro_ts": 1796522968,
+ "ultimo_giro_ts": 1796526025,
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "4 email nuove in questo giro"
+   "nota": "0 email nuove in questo giro"
   }
  }
 }
