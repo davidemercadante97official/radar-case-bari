@@ -9950,7 +9950,8 @@
    "primo_ts": 1794997918,
    "altri_link": [
     "https://www.casa.it/immobili/55390551/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds",
-    "https://www.idealista.it/immobile/37717127/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-06T112136&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=c002e2b6-f229-492b-8b36-497feb5f5860"
+    "https://www.idealista.it/immobile/37717127/?utm_medium=email&utm_campaign=daily_multiple_noSugg&utm_campaigntype=retention&utm_project=adNotification&utm_source=alerts-id&utm_date_send=2026-12-06T112136&utm_link=propertyNewPhoto&utm_recipient_id=fo8Ed44Jxb+fcXL7dfmfqUrJT2cEhOM3dZo+NYz0cuI=&origin=alertMultipleDailyWithoutSuggestions&savedSearchAlertId=68736686&genericSearch=false&utm_notification_id=c002e2b6-f229-492b-8b36-497feb5f5860",
+    "https://www.casa.it/immobili/55394960/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
    ]
   },
   "9e45c82e86d9368e": {
@@ -52635,7 +52636,10 @@
    "impronta": "37ecc03fdc40",
    "primo": "05/12 11:38",
    "visto": "05/12 11:38",
-   "primo_ts": 1796467302
+   "primo_ts": 1796467302,
+   "altri_link": [
+    "https://www.casa.it/immobili/55394910/?utm_source=alerts-casa&utm_medium=email&utm_campaign=express_newAd_noSugg_sale_saveSearch&aid=MTgyNjAzMTE%3D&utm_content=emailAlertAds"
+   ]
   },
   "18034813715d11ba": {
    "prezzo": 50966.0,
@@ -55672,10 +55676,13 @@
   "<20261206122504.C6AF118094D@mxs8.idealista.com>",
   "<46.BE.47725.394551B6@i-0933ece6f66bb490d.mta3vrest.sd.prd.sparkpost>",
   "<B2.34.61412.CCE751B6@i-01a94a91d7039bc96.mta3vrest.sd.prd.sparkpost>",
-  "<20261206185631.67A61FC0104@mxs1.idealista.com>"
+  "<20261206185631.67A61FC0104@mxs1.idealista.com>",
+  "<91.56.19803.A67B51B6@i-07cad0af1e5f569c8.mta3vrest.sd.prd.sparkpost>",
+  "<4248aaa8-ddc6-1a16-3fc9-28f8fdda5d13@casa.it>",
+  "<c150af09-1bc3-8401-bf0b-da5e813185f7@casa.it>"
  ],
  "tg_offset": 928800446,
- "ultimo_giro": "06/12 20:07",
+ "ultimo_giro": "06/12 21:02",
  "siti": {
   "Tecnocasa": {
    "annunci": 45,
@@ -55755,11 +55762,11 @@
  },
  "ultimo_giro_siti_ts": 1796584167.3039386,
  "ultimo_giro_siti": "06/12 20:07",
- "ultimo_giro_ts": 1796584167,
+ "ultimo_giro_ts": 1796587415,
  "fonti": {
   "Email (portali)": {
    "ok": true,
-   "nota": "1 email nuove in questo giro"
+   "nota": "3 email nuove in questo giro"
   }
  }
 }
