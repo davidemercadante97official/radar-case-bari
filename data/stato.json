@@ -55638,7 +55638,7 @@
   "<46.BE.47725.394551B6@i-0933ece6f66bb490d.mta3vrest.sd.prd.sparkpost>"
  ],
  "tg_offset": 928800446,
- "ultimo_giro": "06/12 14:56",
+ "ultimo_giro": "06/12 15:42",
  "siti": {
   "Tecnocasa": {
    "annunci": 30,
@@ -55721,7 +55721,7 @@
  },
  "ultimo_giro_siti_ts": 1796565587.7528255,
  "ultimo_giro_siti": "06/12 14:56",
- "ultimo_giro_ts": 1796565588,
+ "ultimo_giro_ts": 1796568220,
  "fonti": {
   "Email (portali)": {
    "ok": true,
