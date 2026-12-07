@@ -33,6 +33,28 @@ SALTA_LINK = re.compile(r"unsubscribe|disiscriv|cancella|preferenz|privacy|app\.
 FINE_SCHEDA = re.compile(r"\bVedi \d+ foto|Scarica l'app|Questa email ti è stata|Non vuoi più ricevere|"
                          r"Modifica (?:la )?ricerca|Gestisci (?:i tuoi )?avvisi", re.I)
 BLOCCHI = {"p", "div", "tr", "td", "li", "br", "table", "h1", "h2", "h3", "h4", "span"}
+# Link di tracciamento che non contengono l'indirizzo dell'annuncio (Immobiliare.it dal
+# novembre 2026: https://clicks.immobiliare.it/f/a/...). Si chiede al tracciamento dove porta
+# (un solo passo, intestazione Location): la pagina dell'annuncio non viene aperta.
+TRACCIAMENTO = re.compile(r"^https?://clicks?\.([\w-]+\.)*(immobiliare|idealista|casa)\.(it|com)/", re.I)
+FONTE_TRACCIAMENTO = {"immobiliare": "Immobiliare.it", "idealista": "Idealista", "casa": "Casa.it"}
+_risolti: dict[str, str | None] = {}
+
+
+def risolvi(url: str) -> str | None:
+    """Dove porta un link di tracciamento (None se non si riesce a saperlo)."""
+    if url in _risolti:
+        return _risolti[url]
+    import requests
+    dove = None
+    try:
+        r = requests.get(url, allow_redirects=False, timeout=15,
+                         headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+        dove = r.headers.get("Location")
+    except Exception as e:
+        print(f"[email] link di tracciamento non risolto: {type(e).__name__}")
+    _risolti[url] = dove
+    return dove
 
 
 def id_da_url(url: str) -> tuple[str, str] | None:
@@ -75,12 +97,16 @@ class _Cards(HTMLParser):
                 return
             found = id_da_url(href)
             key = f"{found[0]}:{found[1]}" if found else None
+            fonte = FONTE[found[0]] if found else None
+            m = None if found else TRACCIAMENTO.match(href)
+            if m:                                 # si risolve dopo, solo se è la scheda di un annuncio
+                key, fonte = "trk:" + href, FONTE_TRACCIAMENTO[m.group(2).lower()]
             if key and (not self.cur or self.cur["key"] != key):
                 same = next((c for c in self.cards if c["key"] == key), None)
                 if same:
                     self.cur = same
                 else:
-                    self.cur = {"key": key, "fonte": FONTE[found[0]], "url": href, "testo": "",
+                    self.cur = {"key": key, "fonte": fonte, "url": href, "testo": "",
                                 "img": self.img}
                     self.cards.append(self.cur)
             self.img = None
@@ -101,17 +127,34 @@ class _Cards(HTMLParser):
 
 
 def annunci_da_html(body: str) -> list[dict]:
+    from .annunci import PREZZO
     p = _Cards()
     p.feed(body)
-    out = []
+    out: dict[str, dict] = {}
     for c in p.cards:
         t = re.sub(r"(\s*\|\s*)+", " | ", c["testo"]).strip(" |")
+        t = re.sub(r"[﻿​]", "", t)
         t = FINE_SCHEDA.split(t)[0].strip(" |")   # via il piè di pagina dell'email
         if len(t) > 900:          # l'ultima scheda si porta dietro il piè di pagina
             t = t[:900]
         c["testo"] = t
-        out.append(c)
-    return out
+        if c["key"].startswith("trk:"):
+            # link di tracciamento: interessa solo se dopo c'è un prezzo (logo, "gestisci
+            # ricerca", app... non ce l'hanno) e solo se porta davvero a un annuncio
+            if not PREZZO.search(t):
+                continue
+            dove = risolvi(c["url"])
+            found = id_da_url(dove or "")
+            if not found:
+                continue          # porta a una ricerca, alla home... non è un annuncio
+            c["key"], c["fonte"] = f"{found[0]}:{found[1]}", FONTE[found[0]]
+            c["url"] = dove.split("?")[0]
+        if c["key"] in out:       # stesso annuncio con più link: si tiene il testo più completo
+            if len(t) > len(out[c["key"]]["testo"]):
+                out[c["key"]]["testo"] = t
+            continue
+        out[c["key"]] = c
+    return list(out.values())
 
 
 def annunci_da_testo(body: str) -> list[dict]:
@@ -167,8 +210,9 @@ def configurato() -> bool:
     return bool(os.getenv("EMAIL_ADDRESS") and os.getenv("EMAIL_APP_PASSWORD"))
 
 
-def leggi_casella(visti: set[str]) -> tuple[list[dict], list[str]]:
-    """Ritorna (annunci, id dei messaggi letti). Salta i messaggi già letti nei giri prima."""
+def leggi_casella(visti: set[str], recupero: dict | None = None) -> tuple[list[dict], list[str]]:
+    """Ritorna (annunci, id dei messaggi letti). Salta i messaggi già letti nei giri prima.
+    recupero = {"mittente": "immobiliare.it", "giorni": 10}: rilegge quelle email una volta."""
     server = os.getenv("EMAIL_IMAP_SERVER") or "imap.gmail.com"
     M = imaplib.IMAP4_SSL(server)
     M.login(os.environ["EMAIL_ADDRESS"], os.environ["EMAIL_APP_PASSWORD"].replace(" ", ""))
@@ -177,7 +221,7 @@ def leggi_casella(visti: set[str]) -> tuple[list[dict], list[str]]:
         for cartella in config.CARTELLE_EMAIL:
             if M.select(f'"{cartella}"', readonly=True)[0] != "OK":
                 continue          # etichetta non ancora creata
-            _leggi_cartella(M, visti, annunci, letti)
+            _leggi_cartella(M, visti, annunci, letti, recupero)
         return annunci, letti
     finally:
         try:
@@ -186,20 +230,27 @@ def leggi_casella(visti: set[str]) -> tuple[list[dict], list[str]]:
             pass
 
 
-def _leggi_cartella(M, visti, annunci, letti):
+def _leggi_cartella(M, visti, annunci, letti, recupero=None):
     since = (datetime.now() - timedelta(days=config.GIORNI_EMAIL)).strftime("%d-%b-%Y")
-    uids = set()
+    uids, da_rileggere = set(), set()
     for dom in config.MITTENTI:
         typ, data = M.uid("search", None, "SINCE", since, "FROM", f'"{dom}"')
         if typ == "OK" and data and data[0]:
             uids.update(data[0].split())
+    if recupero:
+        # una tantum: rilegge le email di un mittente degli ultimi N giorni, anche se già lette
+        dal = (datetime.now() - timedelta(days=recupero["giorni"])).strftime("%d-%b-%Y")
+        typ, data = M.uid("search", None, "SINCE", dal, "FROM", f'"{recupero["mittente"]}"')
+        if typ == "OK" and data and data[0]:
+            da_rileggere = set(data[0].split())
+            uids |= da_rileggere
     for uid in sorted(uids, key=int):
         typ, data = M.uid("fetch", uid, "(BODY.PEEK[])")   # PEEK: non segna come letto
         if typ != "OK" or not data or not data[0]:
             continue
         msg = email.message_from_bytes(data[0][1])
         mid = (msg.get("Message-ID") or "").strip() or hashlib.sha1(data[0][1][:4000]).hexdigest()
-        if mid in visti:
+        if mid in visti and uid not in da_rileggere:
             continue
         letti.append(mid)
         annunci.extend(annunci_da_email(msg))

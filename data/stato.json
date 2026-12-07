@@ -57931,5 +57931,9 @@
    "ok": true,
    "nota": "3 email nuove in questo giro"
   }
+ },
+ "recupero": {
+  "mittente": "immobiliare.it",
+  "giorni": 10
  }
 }

@@ -123,7 +123,9 @@ def raccogli(s, stati, ora, file, siti_forza, niente_siti):
             cards = email_avvisi.annunci_da_email(email.message_from_bytes(f.read()))
         letti = []
     elif email_avvisi.configurato():
-        cards, letti = email_avvisi.leggi_casella(set(s["email_lette"]))
+        # "recupero" nella memoria = rilettura una tantum (es. email di Immobiliare non lette prima)
+        cards, letti = email_avvisi.leggi_casella(set(s["email_lette"]), s.pop("recupero", None))
+        letti = [m for m in letti if m not in set(s["email_lette"])]
     else:
         print("Email non configurata (EMAIL_ADDRESS / EMAIL_APP_PASSWORD nel file .env).")
         cards, letti = [], []

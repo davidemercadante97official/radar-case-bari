@@ -171,6 +171,28 @@ class TestRadar(unittest.TestCase):
         self.assertEqual(config.MAX_VENDITA, 200_000)        # dopo il blocco tornano le regole principali
         self.assertTrue(config.AFFITTI_OK and config.ASTE_OK)
 
+    def test_email_immobiliare_tracciamento(self):
+        # dal novembre 2026 Immobiliare.it usa link di tracciamento senza il numero dell'annuncio
+        html = """<a href="https://clicks.immobiliare.it/f/a/LOGO~~/x"><img src="https://x/logo.png"></a>
+        <p>1 nuovo annuncio per: Bari vendita fino a 200.000 €</p>
+        <a href="https://clicks.immobiliare.it/f/a/ANN~~/y">﻿Trilocale via Luca De Samuele-Cagnazzi 8, Poggiofranco, Bari﻿</a>
+        <p>Poggiofranco</p><p>€ 135.000</p><p>€ 155.000 (-12,9%)</p><p>80 m² | 3 locali | 1 bagno</p>
+        <a href="https://clicks.immobiliare.it/f/a/ANN~~/y">VEDI DETTAGLI</a>
+        <a href="https://clicks.immobiliare.it/f/a/RIC~~/z">Avvia ricerca</a><p>Fino a € 200.000</p>"""
+        dove = {"https://clicks.immobiliare.it/f/a/LOGO~~/x": "https://www.immobiliare.it/?utm=logo",
+                "https://clicks.immobiliare.it/f/a/ANN~~/y": "https://www.immobiliare.it/annunci/132355352/?utm=x",
+                "https://clicks.immobiliare.it/f/a/RIC~~/z": "https://www.immobiliare.it/search-list/?vrt=1"}
+        vero = email_avvisi.risolvi
+        email_avvisi.risolvi = lambda u: dove.get(u)
+        try:
+            cards = email_avvisi.annunci_da_html(html)
+        finally:
+            email_avvisi.risolvi = vero
+        self.assertEqual([c["key"] for c in cards], ["immobiliare:132355352"])   # niente logo né ricerca
+        a = prepara(cards[0])
+        self.assertEqual(a["url"], "https://www.immobiliare.it/annunci/132355352/")
+        self.assertEqual((a["prezzo"], a["mq"], a["locali"], a["zona"]), (135000, 80, 3, "Poggiofranco"))
+
     def test_siti_schede(self):
         import re
         from bs4 import BeautifulSoup
