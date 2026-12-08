@@ -40537,7 +40537,10 @@
    "impronta": "a02c6c36331d",
    "primo": "07/12 19:55",
    "visto": "07/12 19:55",
-   "primo_ts": 1796670127
+   "primo_ts": 1796670127,
+   "altri_link": [
+    "https://www.immobiliare.it/annunci/135462145/"
+   ]
   },
   "a9dd34be582a63d3": {
    "prezzo": 490.0,
@@ -42300,6 +42303,6 @@
  },
  "ultimo_giro_siti": "08/12 17:59",
  "tg_offset": 201255722,
- "ultimo_giro": "08/12 17:59",
- "ultimo_giro_ts": 1796749298
+ "ultimo_giro": "08/12 18:54",
+ "ultimo_giro_ts": 1796752586
 }

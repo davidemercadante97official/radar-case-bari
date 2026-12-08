@@ -59418,7 +59418,10 @@
    "impronta": "a02c6c36331d",
    "primo": "07/12 19:55",
    "visto": "07/12 19:55",
-   "primo_ts": 1796670110
+   "primo_ts": 1796670110,
+   "altri_link": [
+    "https://www.immobiliare.it/annunci/135462145/"
+   ]
   },
   "a9dd34be582a63d3": {
    "prezzo": 490.0,
@@ -62468,10 +62471,11 @@
   "<20261208102408.9B37C9A01B4@mxs3.idealista.com>",
   "<81.D3.18800.E5BD71B6@i-0f5d359962ec32d6b.mta3vrest.sd.prd.sparkpost>",
   "<A4.D4.63689.0F5081B6@i-0dcae1139d500ecaf.mta3vrest.sd.prd.sparkpost>",
-  "<34.F0.16138.4DF281B6@i-0780a6785c3b2dc35.mta3vrest.sd.prd.sparkpost>"
+  "<34.F0.16138.4DF281B6@i-0780a6785c3b2dc35.mta3vrest.sd.prd.sparkpost>",
+  "<54.AC.28991.95D381B6@i-0920ce50770982a74.mta3vrest.sd.prd.sparkpost>"
  ],
  "tg_offset": 928800446,
- "ultimo_giro": "08/12 17:59",
+ "ultimo_giro": "08/12 18:54",
  "siti": {
   "Tecnocasa": {
    "annunci": 45,
@@ -62551,7 +62555,7 @@
  },
  "ultimo_giro_siti_ts": 1796749297.5606985,
  "ultimo_giro_siti": "08/12 17:59",
- "ultimo_giro_ts": 1796749298,
+ "ultimo_giro_ts": 1796752585,
  "fonti": {
   "Email (portali)": {
    "ok": true,
